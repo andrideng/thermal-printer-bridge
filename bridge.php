@@ -247,7 +247,6 @@ class ThermalPrinterBridge {
         );
         $items = $resp['data'];
 
-
         $brg = count($items);
         $jumlah = 0;
         $grandTotal = 0;
@@ -270,7 +269,6 @@ class ThermalPrinterBridge {
            
             // $sisa = $lineWidth - strlen($each) - 1;
             // $sisa = max(0, $sisa);
-
 
             $printer->text(sprintf("%-20s\n", ++$no.'. '.$name));
             $printer->setJustification(Printer::JUSTIFY_LEFT);
