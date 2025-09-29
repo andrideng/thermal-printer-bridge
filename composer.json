@@ -1,0 +1,14 @@
+{
+    "name": "thermal-bridge/printer",
+    "description": "Bridge PHP untuk thermal printer dari cloud system",
+    "type": "project",
+    "require": {
+        "mike42/escpos-php": "^3.0"
+    },
+    "authors": [
+        {
+            "name": "Developer",
+            "email": "dev@example.com"
+        }
+    ]
+}

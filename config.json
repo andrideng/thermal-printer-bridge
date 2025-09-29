@@ -1,0 +1,6 @@
+{
+    "printer_type": "windows",
+    "printer_name": "Printer2",
+    "allowed_origins": ["*"],
+    "log_enabled": true
+}
